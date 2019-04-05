@@ -8,7 +8,7 @@
 
 
 ## Name of the Project
- **Social System mAP of CAU = SSAP CAU**
+ Social System mAP of CAU = **SSAP CAU**
 
 
 ## Summary
